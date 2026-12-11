@@ -71,3 +71,9 @@ See `.env.example` for details.
 - YouTube: <https://www.youtube.com/@nitrostackai>
 - LinkedIn: <https://linkedin.com/company/nitrostack-ai/>
 - GitHub: <https://github.com/nitrostackai>
+
+ ##Team Members
+ 
+- Ayush Raj
+- Dinkar kumar
+- Harshit Sharma
